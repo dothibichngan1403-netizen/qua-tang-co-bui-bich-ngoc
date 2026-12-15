@@ -1,0 +1,122 @@
+[
+  {
+    "file": "avatar.jpg",
+    "orig_w": 960,
+    "orig_h": 960,
+    "final_w": 1920,
+    "final_h": 1920,
+    "upscaled": true,
+    "low_res_origin": true,
+    "orientation": "square"
+  },
+  {
+    "file": "cover.jpg",
+    "orig_w": 1080,
+    "orig_h": 1080,
+    "final_w": 1080,
+    "final_h": 1080,
+    "upscaled": false,
+    "low_res_origin": true,
+    "orientation": "square"
+  },
+  {
+    "file": "journalist-legacy.jpg",
+    "orig_w": 1036,
+    "orig_h": 2259,
+    "final_w": 1036,
+    "final_h": 2259,
+    "upscaled": false,
+    "low_res_origin": true,
+    "orientation": "portrait"
+  },
+  {
+    "file": "moment-01.jpg",
+    "orig_w": 853,
+    "orig_h": 854,
+    "final_w": 1706,
+    "final_h": 1708,
+    "upscaled": true,
+    "low_res_origin": true,
+    "orientation": "square"
+  },
+  {
+    "file": "moment-02.jpg",
+    "orig_w": 956,
+    "orig_h": 960,
+    "final_w": 1912,
+    "final_h": 1920,
+    "upscaled": true,
+    "low_res_origin": true,
+    "orientation": "square"
+  },
+  {
+    "file": "moment-03.jpg",
+    "orig_w": 957,
+    "orig_h": 960,
+    "final_w": 1914,
+    "final_h": 1920,
+    "upscaled": true,
+    "low_res_origin": true,
+    "orientation": "square"
+  },
+  {
+    "file": "moment-04.jpg",
+    "orig_w": 874,
+    "orig_h": 883,
+    "final_w": 1748,
+    "final_h": 1766,
+    "upscaled": true,
+    "low_res_origin": true,
+    "orientation": "square"
+  },
+  {
+    "file": "moment-05.jpg",
+    "orig_w": 720,
+    "orig_h": 720,
+    "final_w": 1440,
+    "final_h": 1440,
+    "upscaled": true,
+    "low_res_origin": true,
+    "orientation": "square"
+  },
+  {
+    "file": "moment-06.jpg",
+    "orig_w": 1440,
+    "orig_h": 1080,
+    "final_w": 1440,
+    "final_h": 1080,
+    "upscaled": false,
+    "low_res_origin": false,
+    "orientation": "landscape"
+  },
+  {
+    "file": "moment-07.jpg",
+    "orig_w": 1280,
+    "orig_h": 960,
+    "final_w": 1280,
+    "final_h": 960,
+    "upscaled": false,
+    "low_res_origin": false,
+    "orientation": "landscape"
+  },
+  {
+    "file": "moment-08.jpg",
+    "orig_w": 1195,
+    "orig_h": 1195,
+    "final_w": 1195,
+    "final_h": 1195,
+    "upscaled": false,
+    "low_res_origin": true,
+    "orientation": "square"
+  },
+  {
+    "file": "moment-09.jpg",
+    "orig_w": 1195,
+    "orig_h": 850,
+    "final_w": 1195,
+    "final_h": 850,
+    "upscaled": false,
+    "low_res_origin": true,
+    "orientation": "landscape"
+  }
+]
